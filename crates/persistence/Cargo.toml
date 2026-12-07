@@ -1,0 +1,11 @@
+[package]
+name = "persistence"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+sim-core.workspace = true
+glam.workspace = true
+noise.workspace = true
+serde.workspace = true
+serde_json.workspace = true

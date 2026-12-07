@@ -1,0 +1,10 @@
+[package]
+name = "proc-geom"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+sim-core.workspace = true
+glam.workspace = true
+bytemuck.workspace = true
+serde.workspace = true

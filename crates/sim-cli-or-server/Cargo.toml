@@ -1,0 +1,11 @@
+[package]
+name = "sim-cli-or-server"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+sim-core.workspace = true
+proc-geom.workspace = true
+persistence.workspace = true
+glam.workspace = true
+rapier3d.workspace = true
